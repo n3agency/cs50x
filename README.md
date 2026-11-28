@@ -1,0 +1,2 @@
+# cs50x
+CS50x 2026 Solutions
