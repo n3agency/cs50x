@@ -1,5 +1,6 @@
 # CS50x 2026 Solution for all assignments — Harvard Introduction to Computer Science
-Only on By n3 Agency
+Only By n3 Agency
+
 A curated study reference and code 
 
 walkthrough repository for **Harvard CS50x 2026** (*CS50’s Introduction to Computer Science*). Designed to help students 
