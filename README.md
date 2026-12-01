@@ -1,5 +1,12 @@
 # CS50x 2026 Solution for all assignments — Harvard Introduction to Computer Science
-Only By n3 Agency
+ By n3 Agency
+
+ ---------------------
+ <p align="center">
+  <img src="https://cs50.gallerycdn.vsassets.io/extensions/cs50/ddb50/1.1.2/1691002683906/Microsoft.VisualStudio.Services.Icons.Default" alt="CS50 Duck" title="Quack!" width="150" />
+</p>
+
+-----------------
 
 A curated study reference and code 
 
